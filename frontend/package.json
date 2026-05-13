@@ -1,0 +1,31 @@
+{
+  "name": "catshop-frontend",
+  "version": "1.0.0",
+  "description": "CatShop Frontend",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "bash run_tests.sh"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.21.1"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.1.5",
+    "@testing-library/react": "^14.1.2",
+    "@types/jest": "^30.0.0",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "@vitejs/plugin-react": "^4.2.1",
+    "jest": "^30.4.2",
+    "jest-environment-jsdom": "^29.7.0",
+    "ts-jest": "^29.4.9",
+    "typescript": "^5.3.3",
+    "vite": "^4.5.1",
+    "vitest": "^1.1.0"
+  }
+}
